@@ -1,3 +1,3 @@
 package gosdk
 
-func OnSpawn(*Player) {}
+func OnSpawn(func(*Player)) {}
