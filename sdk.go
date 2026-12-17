@@ -6,7 +6,7 @@ func New() *plugin {
 	return &plugin{}
 }
 
-func (*plugin) World() {}
+func (*plugin) World(func(*World)) {}
 
 func (*plugin) OnJoin() {}
 
