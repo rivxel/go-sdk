@@ -1,3 +1,9 @@
 package sdk
 
-func OnSpawn(func(*Player)) {}
+type plugin struct{}
+
+func New() *plugin {
+	return &plugin{}
+}
+
+func (*plugin) OnSpawn(func(*Player)) {}
