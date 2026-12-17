@@ -1,4 +1,4 @@
-package gosdk
+package sdk
 
 type Player struct{}
 
